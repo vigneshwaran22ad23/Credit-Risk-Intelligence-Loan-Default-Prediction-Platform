@@ -1,0 +1,12 @@
+Feature,Importance
+Credit_History,0.45359874
+Loan_Amount_Term,0.08500835
+Education,0.07407561
+Property_Area,0.061735105
+Married,0.057032544
+CoapplicantIncome,0.05217177
+LoanAmount,0.04657011
+Self_Employed,0.045005687
+ApplicantIncome,0.04469593
+Dependents,0.04306424
+Gender,0.037041865
